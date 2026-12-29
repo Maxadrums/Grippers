@@ -8,7 +8,7 @@ const tex=n=>fs.readFileSync(here+'textures/'+n);
 const MAT={stone:{C:'stone_C.jpg',N:'stone_N.jpg',r:.84},wood:{C:'wood_C.jpg',N:'wood_N.jpg',r:.72},plaster:{C:'plaster_C.jpg',N:'plaster_N.jpg',r:.9},moss:{C:'moss_C.jpg',N:'moss_N.jpg',R:'moss_R.jpg',r:1},paper:{C:'paper_C.jpg',r:.8},
  cloth:{r:.9,two:1},satin:{r:.34,two:1},lace:{C:'lace.png',r:.85,mask:1,two:1},metal:{C:'metal_C.jpg',r:.36,m:.85},print:{C:'print_C.jpg',r:.8},art:{C:'art_C.jpg',r:.8,two:1},glow:{E:'glow.png',r:.35,es:2},glass:{r:.06,a:.07,fx:1}};
 // glow palette, sRGB
-const pal={sick:'#c9960f',acid:'#a3a51a',amber:'#cf7a18',yellow:'#e8b01c',green:'#46ff2a',neon:'#ffcc08',flame:'#ffc24a',neon2:'#ff2a1c',moon:'#a9b8ff',dim:'#1c1018',pale:'#cdbb7c',red:'#d8141c',olive:'#5f6212',curt:'#7a0f18',lampp:'#f0a028',lampa:'#ffc85a'};
+const pal={sick:'#c9960f',acid:'#a3a51a',amber:'#cf7a18',yellow:'#e8b01c',green:'#46ff2a',neon:'#ffcc08',flame:'#ffc24a',neon2:'#ff2a1c',moon:'#a9b8ff',dim:'#1c1018',pale:'#cdbb7c',red:'#d8141c',olive:'#5f6212',curt:'#7a0f18',lampp:'#f0a028',lampa:'#ffc85a',slime:'#286806'};
 {const{default:sharp}=await import('sharp');const w=16,b=Buffer.alloc(NG*w*w*3);for(const k in glow){const c=parseInt(pal[k].slice(1),16);for(let y=0;y<w;y++)for(let x=0;x<w;x++){const o=(y*NG*w+glow[k]*w+x)*3;b[o]=c>>16;b[o+1]=c>>8&255;b[o+2]=c&255}}fs.writeFileSync(here+'textures/glow.png',await sharp(b,{raw:{width:NG*w,height:w,channels:3}}).png().toBuffer())}
 // ------ bake
 const names=Object.keys(parts),items=[];for(const n of names)for(const m of Object.keys(parts[n].mats)){const q=parts[n].mats[m];if(q.i.length)items.push({part:parts[n],mat:m,q,n:q.p.length/3})}

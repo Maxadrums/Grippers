@@ -231,9 +231,9 @@
    "radius": 750
   },
   {
-   "name": "red cross",
+   "name": "green cross",
    "at": [240, 471, 505],
-   "color": [1, 0.12, 0.08],
+   "color": [0.14, 0.8, 0.05],
    "candela": 3,
    "radius": 400
   },

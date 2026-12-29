@@ -10,7 +10,7 @@ export const lean=y=>{const t=y-3.3;return t<=0?0:.11*t+.012*t*t};
 export const slump=p=>{const y=p.y;p.z+=lean(y);if(y>8.2){const k=sstep(8.2,12.6,y);p.x+=.06*k*Math.sin(p.z*.7);p.y-=.30*k*(.5+.5*Math.cos((p.x+4.6)*.52))}};
 /** a room on a leaning floor: things stand straight, but at the right place */
 export const stand=(F,fn)=>at([0,F,lean(F)],[0,0,0],fn);
-export const glow={sick:0,acid:1,amber:2,yellow:3,green:4,neon:5,flame:6,neon2:7,moon:8,dim:9,pale:10,red:11,olive:12,curt:13,lampp:14,lampa:15};export const NG=16;
+export const glow={sick:0,acid:1,amber:2,yellow:3,green:4,neon:5,flame:6,neon2:7,moon:8,dim:9,pale:10,red:11,olive:12,curt:13,lampp:14,lampa:15,slime:16};export const NG=32;
 export const guv=k=>[(glow[k]+.5)/NG,.5];
 export const G=(k,fn)=>fn; // marker
 /** Emit any primitive as glowing: geometry gets the palette spot as uv */
@@ -62,5 +62,5 @@ export const textShape=(font,str,size)=>{const p=font.getPath(str,0,0,size),L=[]
 export const cols=[],lights=[];
 export const colBox=(x0,x1,y0,y1,z0,z1)=>cols.push({k:'b',v:[Math.min(x0,x1),Math.max(x0,x1),Math.min(y0,y1),Math.max(y0,y1),Math.min(z0,z1),Math.max(z0,z1)]});
 export const colRamp=(xa,ya,xb,yb,z0,z1)=>cols.push({k:'r',v:[xa,ya,xb,yb,z0,z1]});
-export const LC={yellow:[1,.80,.22],sick:[1,.78,.10],acid:[.80,.95,.10],red:[1,.12,.08],amber:[1,.5,.15],pink:[1,.16,.42],rose:[1,.38,.45],green:[.25,1,.12],violet:[.5,.2,1],moon:[.62,.72,1],warm:[1,.62,.34],soft:[1,.8,.62]};
+export const LC={yellow:[1,.80,.22],sick:[1,.78,.10],acid:[.80,.95,.10],red:[1,.12,.08],amber:[1,.5,.15],pink:[1,.16,.42],rose:[1,.38,.45],green:[.25,1,.12],slime:[.14,.80,.05],violet:[.5,.2,1],moon:[.62,.72,1],warm:[1,.62,.34],soft:[1,.8,.62]};
 export const light=(p,c,cd,r=6,web=false,name='',s=.16)=>lights.push({p:[p[0],p[1],p[2]+lean(p[1])],c:typeof c=='string'?LC[c]:c,cd,r,web,name,s});

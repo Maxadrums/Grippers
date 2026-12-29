@@ -14,7 +14,7 @@ void main(){vec3 V=normalize(cameraPosition-vP),Ng=normalize(vN),N=Ng;float bk=1
  vec4 al=texture2D(tC,vU);vec2 dx=dFdx(vU*1024.),dy=dFdy(vU*1024.);float lod=max(0.,.5*log2(max(dot(dx,dx),dot(dy,dy))));if(al.a*(1.+lod*.28)<.5)discard;
 #endif
 #ifdef GLOW
- vec3 e=lin(texture2D(tE,vU).rgb);float f=1.;float id=floor(vU.x*16.);if(id==6.)f=.85+.15*sin(time*9.+vP.x*7.+vP.z*5.);if(id==5.||id==7.)f=.9+.1*step(.12,fract(sin(floor(time*7.))*43.7));vec3 c=e*es*f;
+ vec3 e=lin(texture2D(tE,vU).rgb);float f=1.;float id=floor(vU.x*32.);if(id==6.)f=.85+.15*sin(time*9.+vP.x*7.+vP.z*5.);if(id==5.||id==7.)f=.9+.1*step(.12,fract(sin(floor(time*7.))*43.7));vec3 c=e*es*f;
  #ifdef FX
  float w=sin(vP.x*9.+time)*sin(vP.z*8.-time*.8+sin(vP.x*3.));vec3 Nw=normalize(N+vec3(cos(vP.x*11.+sin(vP.z*7.)+time),0.,cos(vP.z*10.+sin(vP.x*6.)-time*.8))*.13);vec3 Rw=reflect(-V,Nw);float fr=pow(1.-max(dot(Nw,V),0.),3.);c*=.42+.16*w+.5*fr;c+=(e+vec3(.25))*(pow(max(dot(Rw,normalize(vec3(-.5,.75,-.3))),0.),40.)*1.3+smoothstep(.55,.62,Rw.y)*smoothstep(.72,.64,Rw.y)*.12)+vec3(.12,.06,.2)*fr;
  #endif
