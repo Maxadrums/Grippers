@@ -1,0 +1,305 @@
+{
+ "key": "grippers",
+ "size_cm": {
+  "x": [-1272, 279],
+  "y": [-449, 806],
+  "z": [-87, 1482]
+ },
+ "doors": [
+  {
+   "part": "SM_D_grippers_door",
+   "hinge": [-20, -62, 17],
+   "open_degrees": 96,
+   "note": "front door, swings in"
+  },
+  {
+   "part": "SM_D_grippers_door2",
+   "hinge": [-1040, -97, 17],
+   "open_degrees": -96,
+   "note": "back door, swings in"
+  }
+ ],
+ "lights": [
+  {
+   "name": "chair lamp",
+   "at": [-233, 240, 195],
+   "color": [1, 0.62, 0.34],
+   "candela": 4.2,
+   "radius": 550
+  },
+  {
+   "name": "standard lamp",
+   "at": [-302, 355, 162],
+   "color": [1, 0.5, 0.15],
+   "candela": 4,
+   "radius": 400
+  },
+  {
+   "name": "fire",
+   "at": [-475, 345, 62],
+   "color": [1, 0.5, 0.15],
+   "candela": 7,
+   "radius": 500
+  },
+  {
+   "name": "on the doctor",
+   "at": [-305, 145, 205],
+   "color": [1, 0.8, 0.62],
+   "candela": 1.7,
+   "radius": 320
+  },
+  {
+   "name": "teeth",
+   "at": [-630, 202, 142],
+   "color": [0.25, 1, 0.12],
+   "candela": 0.5,
+   "radius": 140
+  },
+  {
+   "name": "picture lamp",
+   "at": [-642, 242, 224],
+   "color": [1, 0.62, 0.34],
+   "candela": 2.4,
+   "radius": 300
+  },
+  {
+   "name": "hall lamp",
+   "at": [-490, 72, 233],
+   "color": [1, 0.62, 0.34],
+   "candela": 5,
+   "radius": 600
+  },
+  {
+   "name": "entrance lamp",
+   "at": [-125, 35, 250],
+   "color": [1, 0.62, 0.34],
+   "candela": 4,
+   "radius": 600
+  },
+  {
+   "name": "operating lamp",
+   "at": [-855, 242, 186],
+   "color": [1, 0.62, 0.34],
+   "candela": 3.6,
+   "radius": 460
+  },
+  {
+   "name": "range",
+   "at": [-935, 255, 62],
+   "color": [1, 0.12, 0.08],
+   "candela": 1.6,
+   "radius": 240
+  },
+  {
+   "name": "behind mother",
+   "at": [-712, 242, 198],
+   "color": [1, 0.8, 0.22],
+   "candela": 0.9,
+   "radius": 180
+  },
+  {
+   "name": "kitchen lamp",
+   "at": [-775, 35, 246],
+   "color": [1, 0.62, 0.34],
+   "candela": 5,
+   "radius": 600
+  },
+  {
+   "name": "grip machine",
+   "at": [-835, 208, 570],
+   "color": [1, 0.62, 0.34],
+   "candela": 3.6,
+   "radius": 460
+  },
+  {
+   "name": "pharmacy",
+   "at": [-735, 324, 515],
+   "color": [1, 0.5, 0.15],
+   "candela": 2.4,
+   "radius": 300
+  },
+  {
+   "name": "other hand",
+   "at": [-930, 338, 475],
+   "color": [1, 0.38, 0.45],
+   "candela": 1.2,
+   "radius": 200
+  },
+  {
+   "name": "grip clinic lamp",
+   "at": [-800, 9, 545],
+   "color": [1, 0.62, 0.34],
+   "candela": 4.5,
+   "radius": 450
+  },
+  {
+   "name": "bed",
+   "at": [-435, 277, 502],
+   "color": [1, 0.62, 0.34],
+   "candela": 2.6,
+   "radius": 300
+  },
+  {
+   "name": "ward lamp",
+   "at": [-420, 123, 570],
+   "color": [1, 0.62, 0.34],
+   "candela": 7,
+   "radius": 600
+  },
+  {
+   "name": "periscope",
+   "at": [-165, 158, 515],
+   "color": [1, 0.8, 0.22],
+   "candela": 2.2,
+   "radius": 260
+  },
+  {
+   "name": "desk lamp",
+   "at": [-105, 324, 510],
+   "color": [1, 0.62, 0.34],
+   "candela": 4.6,
+   "radius": 360
+  },
+  {
+   "name": "stair lamp",
+   "at": [-100, -8, 560],
+   "color": [1, 0.5, 0.15],
+   "candela": 2.5,
+   "radius": 350
+  },
+  {
+   "name": "diploma press",
+   "at": [-270, 222, 840],
+   "color": [1, 0.62, 0.34],
+   "candela": 6.5,
+   "radius": 550
+  },
+  {
+   "name": "eye window",
+   "at": [0, 237, 860],
+   "color": [1, 0.8, 0.22],
+   "candela": 3,
+   "radius": 500
+  },
+  {
+   "name": "lectern",
+   "at": [-310, 334, 890],
+   "color": [1, 0.62, 0.34],
+   "candela": 3,
+   "radius": 400
+  },
+  {
+   "name": "university sign",
+   "at": [-360, 241, 875],
+   "color": [1, 0.8, 0.22],
+   "candela": 5,
+   "radius": 500
+  },
+  {
+   "name": "dean lamp",
+   "at": [-890, 227, 840],
+   "color": [1, 0.62, 0.34],
+   "candela": 7,
+   "radius": 550
+  },
+  {
+   "name": "attic fill",
+   "at": [-640, 252, 940],
+   "color": [0.5, 0.2, 1],
+   "candela": 3.2,
+   "radius": 600
+  },
+  {
+   "name": "chandelier",
+   "at": [-530, 255, 915],
+   "color": [1, 0.5, 0.15],
+   "candela": 7,
+   "radius": 650
+  },
+  {
+   "name": "hatch lantern",
+   "at": [-270, -234, 1260],
+   "color": [1, 0.62, 0.34],
+   "candela": 18,
+   "radius": 850
+  },
+  {
+   "name": "head mirror",
+   "at": [300, 287, 1170],
+   "color": [1, 0.62, 0.34],
+   "candela": 15,
+   "radius": 750
+  },
+  {
+   "name": "red cross",
+   "at": [240, 471, 505],
+   "color": [1, 0.12, 0.08],
+   "candela": 3,
+   "radius": 400
+  },
+  {
+   "name": "sign",
+   "at": [195, 153, 400],
+   "color": [1, 0.78, 0.1],
+   "candela": 5,
+   "radius": 700
+  },
+  {
+   "name": "door lantern",
+   "at": [50, -112, 200],
+   "color": [1, 0.78, 0.1],
+   "candela": 1.7,
+   "radius": 600
+  },
+  {
+   "name": "door lantern",
+   "at": [50, 100, 200],
+   "color": [1, 0.78, 0.1],
+   "candela": 1.7,
+   "radius": 600
+  },
+  {
+   "name": "tree lamp",
+   "at": [-315, 685, 200],
+   "color": [1, 0.78, 0.1],
+   "candela": 6,
+   "radius": 750
+  },
+  {
+   "name": "tree upper",
+   "at": [-595, 727, 430],
+   "color": [1, 0.62, 0.34],
+   "candela": 15,
+   "radius": 700
+  },
+  {
+   "name": "horn",
+   "at": [-20, -460, 250],
+   "color": [1, 0.62, 0.34],
+   "candela": 7,
+   "radius": 700
+  },
+  {
+   "name": "side lantern",
+   "at": [-560, -186, 198],
+   "color": [1, 0.5, 0.15],
+   "candela": 6,
+   "radius": 600
+  },
+  {
+   "name": "painted hospital",
+   "at": [-1355, 235, 290],
+   "color": [1, 0.62, 0.34],
+   "candela": 7,
+   "radius": 700
+  },
+  {
+   "name": "back door lantern",
+   "at": [-1086, -125, 198],
+   "color": [1, 0.5, 0.15],
+   "candela": 5,
+   "radius": 600
+  }
+ ],
+ "credits": ["Design, model and code made for Spectralvania. Characters and artwork belong to Spectralvania.", "Craft studied from davethegun's buildings. No geometry, code or drawings of theirs are used.", "Rock Face texture by Greg Zaal and Dario Barresi, Rough Wood texture by Rob Tuytel, Poly Haven, CC0.", "Moss texture from the Spectralvania town textures. Lace, wallpaper, pictures and printed signs are drawn by the code.", "Fonts: Griffy, Jolly Lodger, Loved by the King and IM Fell DW Pica, SIL Open Font License 1.1.", "Browser page: three.js and three-mesh-bvh, MIT."]
+}
